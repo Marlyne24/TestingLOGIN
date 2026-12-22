@@ -6,4 +6,5 @@ test('Login test', async ({ page }) => {
 
   await loginPage.navigateToLoginPage();
   await loginPage.login('Test100011', '12345');
+  await loginPage .login('Test100021', '123456');
 });
